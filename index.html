@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teknologi Metalurgi Ekstraksi — Fakultas Vokasi UNHAS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-primary: #fdfdfa;
+            --bg-secondary: #f5f4ef;
+            --text-main: #11161b;
+            --text-muted: #56616b;
+            --accent-color: #1b365d; /* Deep Navy Royal */
+            --border-color: #2c3e50;
+            --border-light: #d1d5db;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            border-bottom: 2px solid var(--text-main);
+            position: sticky;
+            top: 0;
+            background-color: var(--bg-primary);
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+        }
+
+        .nav-logo {
+            font-family: 'Lora', serif;
+            font-weight: 600;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-color);
+        }
+
+        .nav-logo span {
+            display: block;
+            font-size: 0.7rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--text-main);
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* --- HERO SECTION --- */
+        #hero {
+            padding: 6rem 0;
+            border-bottom: 1px solid var(--text-main);
+            background-color: var(--bg-primary);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .hero-badge {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+
+        .hero-title {
+            font-family: 'Lora', serif;
+            font-size: 3.5rem;
+            line-height: 1.1;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-title em {
+            font-style: italic;
+            color: var(--accent-color);
+        }
+
+        .hero-text {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+            margin-bottom: 2.5rem;
+            max-width: 580px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn-primary {
+            background-color: var(--text-main);
+            color: var(--bg-primary);
+            padding: 1rem 2rem;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 1px solid var(--text-main);
+            transition: all 0.2s;
+        }
+
+        .btn-primary:hover {
+            background-color: transparent;
+            color: var(--text-main);
+        }
+
+        .btn-secondary {
+            border: 1px solid var(--text-main);
+            color: var(--text-main);
+            padding: 1rem 2rem;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.2s;
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-secondary);
+        }
+
+        .hero-manifesto {
+            border: 1px solid var(--text-main);
+            padding: 2.5rem;
+            background-color: var(--bg-secondary);
+        }
+
+        .manifesto-title {
+            font-family: 'Lora', serif;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--text-main);
+            padding-bottom: 0.5rem;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .stat-box {
+            text-align: left;
+        }
+
+        .stat-number {
+            font-family: 'Lora', serif;
+            font-size: 2rem;
+            color: var(--accent-color);
+        }
+
+        .stat-label {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            letter-spacing: 1px;
+        }
+
+        /* --- PROFIL PRODI --- */
+        .section-padding {
+            padding: 6rem 0;
+            border-bottom: 1px solid var(--text-main);
+        }
+
+        .section-header {
+            margin-bottom: 4rem;
+        }
+
+        .section-number {
+            font-family: 'Lora', serif;
+            font-size: 1.2rem;
+            font-style: italic;
+            color: var(--accent-color);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-family: 'Lora', serif;
+            font-size: 2.5rem;
+            font-weight: 400;
+        }
+
+        .profil-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .prose {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+
+        .prose p {
+            margin-bottom: 1.5rem;
+        }
+
+        .focus-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .focus-item {
+            border-left: 3px solid var(--accent-color);
+            padding-left: 1.5rem;
+        }
+
+        .focus-item h4 {
+            font-family: 'Lora', serif;
+            font-size: 1.2rem;
+            margin-bottom: 0.25rem;
+            color: var(--text-main);
+        }
+
+        .focus-item p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+        }
+
+        /* --- VISI MISI --- */
+        .bg-alt {
+            background-color: var(--bg-secondary);
+        }
+
+        .visi-misi-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 4rem;
+        }
+
+        .visi-box h3, .misi-box h3 {
+            font-family: 'Lora', serif;
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            color: var(--accent-color);
+        }
+
+        .visi-box p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            font-style: italic;
+        }
+
+        .misi-ol {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .misi-ol li {
+            position: relative;
+            padding-left: 2.5rem;
+            font-size: 0.95rem;
+        }
+
+        .misi-ol li::before {
+            content: "0" counter(index);
+            counter-increment: index;
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-family: 'Lora', serif;
+            font-weight: 600;
+            color: var(--accent-color);
+        }
+
+        /* --- KURIKULUM --- */
+        .tabs-container {
+            margin-bottom: 2rem;
+            border-bottom: 1px solid var(--border-light);
+            display: flex;
+            gap: 1rem;
+            overflow-x: auto;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            padding: 1rem 1.5rem;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            cursor: pointer;
+            color: var(--text-muted);
+            border-bottom: 2px solid transparent;
+            white-space: nowrap;
+        }
+
+        .tab-btn.active {
+            color: var(--text-main);
+            border-bottom: 2px solid var(--text-main);
+        }
+
+        .table-panel {
+            display: none;
+        }
+
+        .table-panel.active {
+            display: block;
+        }
+
+        .curriculum-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+
+        .curriculum-table th {
+            padding: 1rem;
+            border-bottom: 2px solid var(--text-main);
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 1px;
+        }
+
+        .curriculum-table td {
+            padding: 1.2rem 1rem;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .curriculum-table tr:hover {
+            background-color: var(--bg-secondary);
+        }
+
+        .badge-sks {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--text-muted);
+            padding: 0.2rem 0.5rem;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        /* --- AKTIVITAS & FASILITAS (Replacing Image Gallery) --- */
+        .filter-container {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            background-color: transparent;
+            border: 1px solid var(--border-light);
+            padding: 0.5rem 1.25rem;
+            font-size: 0.8rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background-color: var(--text-main);
+            color: var(--bg-primary);
+            border-color: var(--text-main);
+        }
+
+        .activity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .activity-card {
+            border: 1px solid var(--text-main);
+            padding: 2rem;
+            background-color: var(--bg-primary);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .activity-tag {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-color);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .activity-title {
+            font-family: 'Lora', serif;
+            font-size: 1.35rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .activity-desc {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* --- KONTAK & FORM --- */
+        .kontak-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 5rem;
+        }
+
+        .info-item {
+            margin-bottom: 2rem;
+        }
+
+        .info-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 0.25rem;
+            color: var(--accent-color);
+        }
+
+        .info-value {
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .form-group label {
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .form-group input, .form-group textarea, .form-group select {
+            border: 1px solid var(--text-main);
+            padding: 0.85rem;
+            font-family: inherit;
+            background-color: var(--bg-primary);
+            font-size: 0.9rem;
+            outline: none;
+        }
+
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+            background-color: var(--bg-secondary);
+        }
+
+        .btn-submit {
+            background-color: var(--text-main);
+            color: var(--bg-primary);
+            border: none;
+            padding: 1rem;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+
+        .btn-submit:hover {
+            opacity: 0.9;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--text-main);
+            color: var(--bg-secondary);
+            padding: 4rem 0;
+            font-size: 0.85rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 4rem;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-logo {
+            font-family: 'Lora', serif;
+            font-size: 1.5rem;
+            color: #ffffff;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links h4 {
+            color: #ffffff;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .footer-links a {
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+        .footer-links a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            color: #64748b;
+            font-size: 0.8rem;
+        }
+
+        /* --- RESPONSIVE RESPONSIVENESS --- */
+        @media (max-width: 968px) {
+            .hero-grid, .profil-grid, .visi-misi-grid, .kontak-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+            .hero-title {
+                font-size: 2.75rem;
+            }
+            .nav-links {
+                display: none;
+            }
+            .menu-toggle {
+                display: block;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-container">
+            <div class="nav-logo">
+                Metalurgi Ekstraksi
+                <span>Fakultas Vokasi UNHAS</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Beranda</a></li>
+                <li><a href="#profil">Profil Prodi</a></li>
+                <li><a href="#visi-misi">Visi & Misi</a></li>
+                <li><a href="#kurikulum">Kurikulum</a></li>
+                <li><a href="#aktivitas">Aktivitas</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div>
+                    <span class="hero-badge">Program Studi D-III Vokasi</span>
+                    <h1 class="hero-title">Teknologi <br><em>Metalurgi Ekstraksi</em></h1>
+                    <p class="hero-text">
+                        Membentuk tenaga ahli operasional profesional yang menguasai teknologi pengolahan mineral dan pemurnian logam guna mendukung hilirisasi industri pertambangan nasional.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#profil" class="btn btn-primary">Eksplorasi Profil</a>
+                        <a href="#kontak" class="btn btn-secondary">Hubungi Kami</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="hero-manifesto">
+                        <h3 class="manifesto-title">Kompetensi Inti</h3>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+                            Kurikulum dirancang secara sinergis bersama sektor industri smelter untuk menghasilkan lulusan siap kerja di Kawasan Timur Indonesia.
+                        </p>
+                        <div class="hero-stats">
+                            <div class="stat-box">
+                                <div class="stat-number">3+</div>
+                                <div class="stat-label">Tahun Program</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">3</div>
+                                <div class="stat-label">Pilar Fokus</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">150+</div>
+                                <div class="stat-label">Siswa Aktif</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">01 //</span>
+                <h2 class="section-title">Profil & Fokus Kajian</h2>
+            </div>
+            <div class="profil-grid">
+                <div class="prose">
+                    <p>
+                        Program Studi Teknologi Metalurgi Ekstraksi di Fakultas Vokasi Universitas Hasanuddin memfokuskan pendidikan pada penerapan sains dan teknik untuk pemisahan logam bernilai tinggi dari batuan bijih mineral alami.
+                    </p>
+                    <p>
+                        Lulusan didorong untuk terampil mengelola operasional pabrik pemrosesan (*smelting & refining*) melalui penggabungan teori metalurgi modern dengan porsi praktikum lapangan intensif.
+                    </p>
+                </div>
+                <div class="focus-list">
+                    <div class="focus-item">
+                        <h4>Pirometalurgi</h4>
+                        <p>Ekstraksi dan pemisahan material logam memanfaatkan reaksi termal energi tinggi di dalam reaktor/tanur tiup.</p>
+                    </div>
+                    <div class="focus-item">
+                        <h4>Hidrometalurgi</h4>
+                        <p>Proses pemurnian komoditas logam berbasis pelarutan kimia berair (leaching) serta pengekstrakan larutan organik.</p>
+                    </div>
+                    <div class="focus-item">
+                        <h4>Elektrometalurgi</h4>
+                        <p>Teknik pengendapan elektrokimia guna memperoleh kualitas pemurnian logam murni tingkat akhir.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="visi-misi" class="section-padding bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">02 //</span>
+                <h2 class="section-title">Arah Strategis</h2>
+            </div>
+            <div class="visi-misi-grid">
+                <div class="visi-box">
+                    <h3>Visi</h3>
+                    <p>“Menjadi Program Studi Teknologi Metalurgi Ekstraksi unggul, inovatif, dan mandiri di tingkat nasional dalam mencetak lulusan vokasional kompeten pada sektor hilirisasi mineral tahun 2030.”</p>
+                </div>
+                <div class="misi-box">
+                    <h3>Misi</h3>
+                    <ol class="misi-ol">
+                        <li style="--index: 1;">Menyelenggarakan proses pembelajaran vokasi berkualitas tinggi demi memenuhi serapan tenaga kerja industri *smelting*.</li>
+                        <li style="--index: 2;">Mengembangkan penelitian terapan tepat guna di bidang pengolahan mineral lokal terintegrasi.</li>
+                        <li style="--index: 3;">Membangun kemitraan strategis dengan badan korporasi pertambangan nasional dalam program magang dan penyerapan kerja lulusan.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kurikulum" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">03 //</span>
+                <h2 class="section-title">Struktur Kurikulum Pembelajaran</h2>
+            </div>
+            
+            <div class="tabs-container">
+                <button class="tab-btn active" onclick="switchSemester(event, 'sem1')">Semester 1</button>
+                <button class="tab-btn" onclick="switchSemester(event, 'sem2')">Semester 2</button>
+                <button class="tab-btn" onclick="switchSemester(event, 'sem3')">Semester 3</button>
+                <button class="tab-btn" onclick="switchSemester(event, 'sem4')">Semester 4</button>
+            </div>
+
+            <div id="sem1" class="table-panel active">
+                <table class="curriculum-table">
+                    <thead>
+                        <tr>
+                            <th>Kode/No</th>
+                            <th>Mata Kuliah</th>
+                            <th>Bobot SKS</th>
+                            <th>Sifat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>01</td><td>Pengantar Teknik Metalurgi</td><td><span class="badge-sks">3 SKS</span></td><td>Wajib Dasar</td></tr>
+                        <tr><td>02</td><td>Kimia Dasar Industri</td><td><span class="badge-sks">3 SKS</span></td><td>Wajib Dasar</td></tr>
+                        <tr><td>03</td><td>Fisika Teknik Dasar</td><td><span class="badge-sks">3 SKS</span></td><td>Wajib Dasar</td></tr>
+                        <tr><td>04</td><td>Matematika Terapan Terintegrasi</td><td><span class="badge-sks">2 SKS</span></td><td>Wajib</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="sem2" class="table-panel">
+                <table class="curriculum-table">
+                    <thead>
+                        <tr>
+                            <th>Kode/No</th>
+                            <th>Mata Kuliah</th>
+                            <th>Bobot SKS</th>
+                            <th>Sifat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>01</td><td>Mineralogi & Petrografi Deskriptif</td><td><span class="badge-sks">3 SKS</span></td><td>Wajib Keahlian</td></tr>
+                        <tr><td>02</td><td>Mekanika Fluida Pengolahan</td><td><span class="badge-sks">2 SKS</span></td><td>Wajib</td></tr>
+                        <tr><td>03</td><td>Gambar Teknik & CAD Berbantuan Komputer</td><td><span class="badge-sks">2 SKS</span></td><td>Wajib Praktik</td></tr>
+                        <tr><td>04</td><td>Teknik Komunisi & Preparasi Sampel Batuan</td><td><span class="badge-sks">3 SKS</span></td><td>Praktikum Inti</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="sem3" class="table-panel">
+                <table class="curriculum-table">
+                    <thead>
+                        <tr>
+                            <th>Kode/No</th>
+                            <th>Mata Kuliah</th>
+                            <th>Bobot SKS</th>
+                            <th>Sifat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>01</td><td>Pirometalurgi I (Prinsip Dasar)</td><td><span class="badge-sks">3 SKS</span></td><td>Wajib Inti</td></tr>
+                        <tr><td>02</td><td>Hidrometalurgi I (Ekstraksi Larutan)</td><td><span class="badge-sks">3 SKS</span></td><td>Wajib Inti</td></tr>
+                        <tr><td>03</td><td>Perpindahan Panas & Massa Reaktor</td><td><span class="badge-sks">3 SKS</span></td><td>Wajib</td></tr>
+                        <tr><td>04</td><td>Korosi, Degradasi & Perlindungan Material</td><td><span class="badge-sks">2 SKS</span></td><td>Pilihan Terarah</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="sem4" class="table-panel">
+                <table class="curriculum-table">
+                    <thead>
+                        <tr>
+                            <th>Kode/No</th>
+                            <th>Mata Kuliah</th>
+                            <th>Bobot SKS</th>
+                            <th>Sifat</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>01</td><td>Pirometalurgi II (Teknologi Smelting)</td><td><span class="badge-sks">3 SKS</span></td><td>Lanjutan Inti</td></tr>
+                        <tr><td>02</td><td>Hidrometalurgi II (Pemurnian Lanjut)</td><td><span class="badge-sks">3 SKS</span></td><td>Lanjutan Inti</td></tr>
+                        <tr><td>03</td><td>Elektrometalurgi Industri</td><td><span class="badge-sks">3 SKS</span></td><td>Wajib Inti</td></tr>
+                        <tr><td>04</td><td>Sistem Pengolahan Limbah & Lingkungan Tambang</td><td><span class="badge-sks">2 SKS</span></td><td>Wajib</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="aktivitas" class="section-padding bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">04 //</span>
+                <h2 class="section-title">Aktivitas & Fasilitas Akademik</h2>
+            </div>
+
+            <div class="filter-container">
+                <button class="filter-btn active" onclick="filterActivities('semua')">Semua Agenda</button>
+                <button class="filter-btn" onclick="filterActivities('laboratorium')">Laboratorium</button>
+                <button class="filter-btn" onclick="filterActivities('industri')">Kunjungan & Magang</button>
+                <button class="filter-btn" onclick="filterActivities('akademik')">Pengembangan & Organisasi</button>
+            </div>
+
+            <div class="activity-grid" id="activityGrid">
+                <div class="activity-card" data-category="laboratorium">
+                    <div>
+                        <span class="activity-tag">Laboratorium Utama</span>
+                        <h3 class="activity-title">Unit Praktikum Pirometalurgi</h3>
+                        <p class="activity-desc">Fasilitas pengujian reduksi bijih mineral menggunakan tanur suhu tinggi terkontrol berskala lab.</p>
+                    </div>
+                </div>
+                <div class="activity-card" data-category="industri">
+                    <div>
+                        <span class="activity-tag">Kunjungan Industri</span>
+                        <h3 class="activity-title">Studi Lapangan PT Vale Indonesia</h3>
+                        <p class="activity-desc">Peninjauan langsung sistem pemrosesan nikel matte terintegrasi di Sorowako oleh mahasiswa prodi.</p>
+                    </div>
+                </div>
+                <div class="activity-card" data-category="akademik">
+                    <div>
+                        <span class="activity-tag">Pengembangan</span>
+                        <h3 class="activity-title">Himpunan Mahasiswa Metalurgi</h3>
+                        <p class="activity-desc">Wadah penguatan kepemimpinan, kompetensi praktis, dan kolaborasi riset antar-angkatan mahasiswa.</p>
+                    </div>
+                </div>
+                <div class="activity-card" data-category="industri">
+                    <div>
+                        <span class="activity-tag">Kerjasama Strategis</span>
+                        <h3 class="activity-title">MoU Bersama Sektor Industri Smelter</h3>
+                        <p class="activity-desc">Kesepakatan kurikulum link-and-match dan jaminan kuota magang industri bagi mahasiswa angkatan lanjut.</p>
+                    </div>
+                </div>
+                <div class="activity-card" data-category="industri">
+                    <div>
+                        <span class="activity-tag">Magang Kerja</span>
+                        <h3 class="activity-title">Praktik Industri PT Freeport Indonesia</h3>
+                        <p class="activity-desc">Program penempatan kerja magang terstruktur selama 6 bulan penuh di divisi pemurnian konsentrat tembaga.</p>
+                    </div>
+                </div>
+                <div class="activity-card" data-category="laboratorium">
+                    <div>
+                        <span class="activity-tag">Laboratorium Utama</span>
+                        <h3 class="activity-title">Lab Analisis Kimia & Mineral</h3>
+                        <p class="activity-desc">Fasilitas instrumen preparasi, karakterisasi material, dan analisis kadar konstituen logam dari sampel bijih.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-number">05 //</span>
+                <h2 class="section-title">Hubungi Sekretariat</h2>
+            </div>
+            
+            <div class="kontak-grid">
+                <div>
+                    <div class="info-item">
+                        <div class="info-label">Alamat Kampus</div>
+                        <div class="info-value">Kampus Fakultas Vokasi, Universitas Hasanuddin, Kabupaten Gowa / Makassar, Sulawesi Selatan, Indonesia.</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Surat Elektronik</div>
+                        <div class="info-value">metalurgi.ekstraksi@unhas.ac.id</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Jam Layanan Operasional</div>
+                        <div class="info-value">Senin – Jumat | 08.00 - 16.00 WITA</div>
+                    </div>
+                </div>
+
+                <div>
+                    <form class="contact-form" onsubmit="handleSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" required placeholder="Tuliskan nama Anda">
+                        </div>
+                        <div class="form-group">
+                            <label for="category">Kategori Kepentingan</label>
+                            <select id="category">
+                                <option>Informasi Penerimaan Mahasiswa Baru</option>
+                                <option>Kemitraan Industri / Smelter</option>
+                                <option>Urusan Administrasi Akademik</option>
+                                <option>Lainnya</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan Anda</label>
+                            <textarea id="message" rows="5" required placeholder="Tuliskan detail pesan Anda..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit" id="submitBtn">Kirim Pesan Resmi</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">Teknologi Metalurgi Ekstraksi</div>
+                    <p style="color: #94a3b8; max-width: 500px;">
+                        Pendidikan Vokasi Universitas Hasanuddin yang adaptif terhadap tantangan pemrosesan material tambang masa depan secara berkelanjutan.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Peta Situs</h4>
+                    <ul>
+                        <li><a href="#hero">Beranda</a></li>
+                        <li><a href="#profil">Profil Prodi</a></li>
+                        <li><a href="#visi-misi">Visi & Misi</a></li>
+                        <li><a href="#kurikulum">Kurikulum</a></li>
+                        <li><a href="#aktivitas">Aktivitas</a></li>
+                        <li><a href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 Teknologi Metalurgi Ekstraksi Vokasi UNHAS. Seluruh Hak Cipta Dilindungi.</div>
+                <div>Aplikasi Fungsional Minimalis</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fungsi Toggle Navigasi Mobile
+        function toggleMenu() {
+            const links = document.getElementById('navLinks');
+            if (links.style.display === 'flex') {
+                links.style.display = 'none';
+            } else {
+                links.style.display = 'flex';
+                links.style.flexDirection = 'column';
+                links.style.position = 'absolute';
+                links.style.top = '100%';
+                links.style.left = '0';
+                links.style.width = '100%';
+                links.style.backgroundColor = 'var(--bg-primary)';
+                links.style.padding = '1.5rem';
+                links.style.borderBottom = '2px solid var(--text-main)';
+            }
+        }
+
+        // Fungsi Ganti Tab Semester (Kurikulum)
+        function switchSemester(event, semesterId) {
+            const panels = document.querySelectorAll('.table-panel');
+            panels.forEach(panel => panel.classList.remove('active'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(semesterId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+
+        // Fungsi Filter Aktivitas (Pengganti Galeri Foto)
+        function filterActivities(category) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.currentTarget.classList.add('active');
+
+            const cards = document.querySelectorAll('.activity-card');
+            cards.forEach(card => {
+                if (category === 'semua' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Pengiriman Form Notifikasi Ringkas
+        function handleSubmit(event) {
+            event.preventDefault();
+            const btn = document.getElementById('submitBtn');
+            btn.textContent = '✓ Pesan Terkirim Sukses';
+            btn.style.backgroundColor = '#16a34a';
+            btn.style.color = '#ffffff';
+            setTimeout(() => {
+                btn.textContent = 'Kirim Pesan Resmi';
+                btn.style.backgroundColor = 'var(--text-main)';
+                document.querySelector('.contact-form').reset();
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
